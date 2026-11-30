@@ -1,0 +1,2148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bhanu Teja Guthula - Avionics, UAV and Embedded Systems Portfolio">
+<title>Bhanu Teja Guthula | Portfolio</title>
+
+<style>
+
+:root {
+    --primary: #172b40;
+    --blue: #24568a;
+    --text: #344455;
+    --muted: #64748b;
+    --border: #dce4ec;
+    --light: #f5f8fb;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 145px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fff;
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #719dd0;
+    outline-offset: 4px;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+h1, h2, h3 {
+    color: var(--primary);
+    line-height: 1.35;
+}
+
+h2 {
+    font-size: 29px;
+    margin-bottom: 30px;
+    letter-spacing: -.6px;
+}
+
+h2::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 25px;
+    background: var(--blue);
+    margin-right: 13px;
+    vertical-align: -2px;
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 3px 14px #172b4008;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 76px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.logo {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: var(--primary);
+    color: white;
+    border-radius: 7px;
+}
+
+.brand small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .5px;
+}
+
+.top-actions,
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    border-top: 1px solid var(--border);
+}
+
+nav a {
+    position: relative;
+    padding: 14px 0;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--blue);
+}
+
+nav a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--blue);
+}
+
+.menu-button {
+    display: none;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 6px;
+    padding: 7px 12px;
+    color: var(--primary);
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 22px;
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    color: var(--primary);
+    background: white;
+}
+
+.btn-outline:hover {
+    background: var(--light);
+    transform: translateY(-2px);
+}
+
+/* Home */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: 85px 0;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: var(--blue);
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 4.5vw, 58px);
+    letter-spacing: -2px;
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.hero-role {
+    font-size: 21px;
+    color: var(--muted);
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    max-width: 560px;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.profile {
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+    position: relative;
+}
+
+.profile::before {
+    content: "";
+    position: absolute;
+    inset: 15px -15px -15px 15px;
+    border: 2px solid #c9d6e3;
+    border-radius: 10px;
+    z-index: -1;
+}
+
+.profile img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary);
+    transition: .2s;
+}
+
+.social-link:hover {
+    background: var(--light);
+    border-color: var(--blue);
+}
+
+.social-link svg {
+    width: 19px;
+    height: 19px;
+}
+
+/* About */
+
+.about-content {
+    max-width: 900px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Education */
+
+.timeline {
+    border-left: 2px solid var(--border);
+    margin-left: 8px;
+    padding-left: 28px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 32px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -35px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    background: var(--blue);
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--blue);
+}
+
+.timeline-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.date {
+    font-size: 13px;
+    color: var(--blue);
+    font-weight: 600;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Experience */
+
+.experience {
+    background: var(--light);
+    padding: 28px;
+    border-left: 4px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+}
+
+.experience ul {
+    margin: 16px 0;
+    padding-left: 22px;
+}
+
+.experience li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Skills */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.skill-box {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: .2s;
+}
+
+.skill-box:hover {
+    border-color: #9eb8d2;
+    box-shadow: 0 5px 20px #172b4008;
+}
+
+.skill-box h3 {
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    padding: 5px 11px;
+    background: var(--light);
+    border: 1px solid #e3eaf1;
+    color: var(--primary);
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+/* Projects */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    transition: .25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #a5bcd2;
+    box-shadow: 0 8px 24px #172b400c;
+}
+
+.featured {
+    grid-column: 1 / -1;
+    border-left: 4px solid var(--blue);
+}
+
+.category {
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 20px;
+}
+
+.project-card .tags {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.status {
+    display: inline-block;
+    width: fit-content;
+    background: var(--light);
+    color: var(--blue);
+    border: 1px solid var(--border);
+    padding: 3px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Certifications and Achievements */
+
+.credential {
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.credential-icon {
+    min-width: 75px;
+    background: var(--light);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.rank {
+    min-width: 100px;
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.rank strong {
+    font-size: 34px;
+    display: block;
+    line-height: 1.1;
+}
+
+.rank small {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* Photo and Video Gallery */
+
+.gallery-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.gallery-heading h2 {
+    margin-bottom: 8px;
+}
+
+.gallery-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.gallery-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gallery-controls button {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+    color: var(--primary);
+    font-size: 14px;
+    transition: .2s;
+}
+
+.gallery-controls button:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.gallery-track {
+    display: flex;
+    gap: 18px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: #b7c7d7 #f1f5f9;
+    padding-bottom: 16px;
+}
+
+.gallery-card {
+    flex: 0 0 calc((100% - 36px) / 3);
+    min-width: 0;
+    scroll-snap-align: start;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+}
+
+.gallery-media {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    background: #edf1f5;
+    border: 0;
+    display: block;
+}
+
+.gallery-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .35s ease;
+    cursor: zoom-in;
+}
+
+.gallery-media:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #111;
+}
+
+.gallery-caption {
+    padding: 18px;
+}
+
+.gallery-caption h3 {
+    font-size: 16px;
+}
+
+.gallery-caption p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.gallery-note {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* Full Image Preview */
+
+dialog {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    max-width: 92vw;
+    max-height: 94vh;
+    border: none;
+    border-radius: 10px;
+    padding: 0;
+    background: white;
+    overflow: auto;
+}
+
+dialog::backdrop {
+    background: rgba(12, 23, 36, .88);
+}
+
+dialog img {
+    display: block;
+    max-width: 90vw;
+    max-height: 76vh;
+    object-fit: contain;
+}
+
+.preview-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px;
+    color: var(--primary);
+}
+
+.close-preview {
+    background: var(--primary);
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 8px 14px;
+}
+
+/* Contact */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+}
+
+.contact-intro h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-intro p {
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+
+.contact-details {
+    display: grid;
+    gap: 12px;
+}
+
+.contact-item {
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+}
+
+.contact-item small {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.contact-item a {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    background: var(--light);
+    padding: 30px 0;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer-name {
+    font-size: 15px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.copyright {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.visitor-counter {
+    text-align: center;
+}
+
+.visitor-counter small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+#visitor-count {
+    color: var(--primary);
+    font-size: 27px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.back-top {
+    background: white;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.back-top:hover {
+    color: white;
+    background: var(--primary);
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        gap: 40px;
+    }
+
+    .gallery-card {
+        flex-basis: calc((100% - 18px) / 2);
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 85px;
+    }
+
+    .topbar {
+        min-height: 70px;
+    }
+
+    .brand {
+        font-size: 15px;
+    }
+
+    .brand small {
+        font-size: 9px;
+    }
+
+    .top-actions .btn {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 0;
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    nav a.active {
+        background: var(--light);
+    }
+
+    nav a.active::after {
+        display: none;
+    }
+
+    section {
+        padding: 42px 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 40px 0;
+    }
+
+    .profile {
+        grid-row: 1;
+        max-width: 215px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .hero-role {
+        font-size: 18px;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        grid-column: auto;
+    }
+
+    .contact-grid {
+        gap: 25px;
+    }
+
+    .gallery-card {
+        flex-basis: 85%;
+    }
+
+    .gallery-media {
+        height: 230px;
+    }
+
+    .footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .visitor-counter {
+        text-align: left;
+    }
+
+    .credential {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Top Bar -->
+
+<header>
+    <div class="container">
+
+        <div class="topbar">
+
+            <a href="#home" class="brand">
+                <div class="logo">BG</div>
+                <div>
+                    Bhanu Teja Guthula
+                    <small>Avionics & UAV Engineering</small>
+                </div>
+            </a>
+
+            <div class="top-actions">
+
+                <a href="assets/resume.pdf"
+                   download
+                   class="btn btn-outline">
+                    Resume ↓
+                </a>
+
+                <a href="#contact" class="btn btn-primary">
+                    Hire Me
+                </a>
+
+                <button class="menu-button"
+                        id="menuButton"
+                        aria-label="Toggle menu"
+                        aria-controls="navigation"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+        </div>
+
+        <nav id="navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </div>
+</header>
+
+<main class="container">
+
+<!-- Home -->
+
+<section class="hero" id="home">
+
+    <div>
+
+        <div class="eyebrow">
+            Avionics · UAV · Embedded Systems
+        </div>
+
+        <h1>
+            Bhanu Teja<br>
+            Siva Ram Guthula
+        </h1>
+
+        <div class="hero-role">
+            M.Tech Avionics Student<br>
+            UAV & Embedded Systems Enthusiast
+        </div>
+
+        <p class="hero-description">
+            Interested in UAV development, flight control,
+            embedded electronics and aircraft communication
+            systems. Currently pursuing my M.Tech in
+            Avionics at JNTUK.
+        </p>
+
+        <div class="actions">
+
+            <a href="assets/resume.pdf"
+               download
+               class="btn btn-primary">
+                ↓ Download Resume
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Hire Me
+            </a>
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://www.linkedin.com/in/bhanu-teja-g21/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-link">
+
+                <svg viewBox="0 0 24 24" fill="#0A66C2">
+                    <path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3ZM6.5 7.7a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4ZM19 19h-3v-5.2c0-1.4-.5-2.1-1.5-2.1S13 12.4 13 13.8V19h-3V9h3v1.3c.6-1.1 1.6-1.6 2.7-1.6 2.2 0 3.3 1.4 3.3 3.8Z"/>
+                </svg>
+
+                LinkedIn ↗
+            </a>
+
+            <a href="https://github.com/bhanutejag21"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="social-link">
+
+                <svg viewBox="0 0 24 24" fill="#172b40">
+                    <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/>
+                </svg>
+
+                GitHub ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="profile">
+
+        <img src="assets/profile.jpg"
+             alt="Bhanu Teja Guthula">
+
+    </div>
+
+</section>
+
+<!-- About Me -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about-content">
+
+        <p>
+            I am pursuing my M.Tech in Avionics at JNTUK,
+            with an academic background in Electronics,
+            Instrumentation and Computer Science.
+        </p>
+
+        <p>
+            My interests include flight control, UAV systems,
+            embedded electronics and communication protocols.
+            I enjoy building hardware, modelling systems and
+            understanding how different engineering components
+            work together. I am looking for opportunities to
+            begin my career in avionics, aerospace and UAV
+            engineering.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Education -->
+
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="timeline">
+
+        <article class="timeline-item">
+
+            <div class="timeline-heading">
+                <h3>M.Tech in Avionics</h3>
+                <span class="date">2024 – Present</span>
+            </div>
+
+            <p>JNTUK, School of Avionics</p>
+            <span class="muted">Current CGPA: 7.5</span>
+
+        </article>
+
+        <article class="timeline-item">
+
+            <div class="timeline-heading">
+                <h3>M.Sc in Electronics & Instrumentation</h3>
+                <span class="date">2021 – 2023</span>
+            </div>
+
+            <p>Andhra University</p>
+            <span class="muted">CGPA: 6.88</span>
+
+        </article>
+
+        <article class="timeline-item">
+
+            <div class="timeline-heading">
+                <h3>B.Sc in Computer Science</h3>
+                <span class="date">2018 – 2021</span>
+            </div>
+
+            <p>Samhitha Degree College, Rajahmundry</p>
+            <span class="muted">CGPA: 7.32</span>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Experience -->
+
+<section id="experience">
+
+    <h2>Experience</h2>
+
+    <div class="experience">
+
+        <h3>Drone Workshop Participant</h3>
+
+        <p class="muted">
+            IIITDM Kurnool | UAV Assembly, Avionics Setup & Flight
+        </p>
+
+        <ul>
+            <li>
+                Assembled a multirotor UAV using motors,
+                ESCs, Pixhawk, GPS and telemetry modules.
+            </li>
+
+            <li>
+                Performed soldering, crimping, wiring
+                and hardware integration.
+            </li>
+
+            <li>
+                Conducted electrical continuity checks
+                before powering the system.
+            </li>
+
+            <li>
+                Configured and tuned ArduPilot
+                using Mission Planner.
+            </li>
+
+            <li>
+                Participated in UAV flight testing.
+            </li>
+        </ul>
+
+        <div class="tags">
+            <span>Pixhawk</span>
+            <span>ArduPilot</span>
+            <span>Mission Planner</span>
+            <span>GPS</span>
+            <span>Telemetry</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Technical Skills -->
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="skills-grid" id="skillsGrid"></div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <article class="project-card featured">
+
+            <div class="category">
+                Control Systems / Academic Research
+            </div>
+
+            <h3>
+                Pitch Angle Control of a 1-DOF Quanser QNET VTOL 2.0
+            </h3>
+
+            <span class="status">2026</span>
+
+            <p>
+                Modelled the pitch dynamics of a 1-DOF VTOL
+                system and designed a fractional-order integral
+                super-twisting sliding-mode controller.
+                Tuned the controller using the Grey Wolf Optimizer
+                and compared its performance against IMC-PID,
+                STSMC, ISTSMC and BSC through a four-experiment
+                evaluation framework in MATLAB.
+            </p>
+
+            <div class="tags">
+                <span>MATLAB</span>
+                <span>Simulink</span>
+                <span>Fractional Order Control</span>
+                <span>Grey Wolf Optimizer</span>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="category">Aircraft Development</div>
+
+            <h3>
+                Fixed-Wing UAV – Boeing Aeromodelling Competition
+            </h3>
+
+            <span class="status">Ongoing</span>
+
+            <p>
+                Developing a fixed-wing RC aircraft for the
+                Boeing Aeromodelling Competition, with a focus
+                on aircraft construction and UAV systems
+                integration.
+            </p>
+
+            <div class="tags">
+                <span>Fixed-Wing UAV</span>
+                <span>Aircraft Construction</span>
+                <span>RC Systems</span>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="category">Embedded Communication</div>
+
+            <h3>Bidirectional CAN Bus Communication</h3>
+
+            <p>
+                Implemented Classical CAN 2.0B communication
+                between Arduino Uno and Arduino Nano at
+                500 kbps using MCP2515 and TJA1050 modules.
+                Verified bidirectional transmission of up to
+                8-byte messages with an 11-bit identifier.
+            </p>
+
+            <div class="tags">
+                <span>Arduino</span>
+                <span>MCP2515</span>
+                <span>TJA1050</span>
+                <span>CAN Bus</span>
+                <span>SPI</span>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="category">UAV Communication</div>
+
+            <h3>MAVLink Message Decoding</h3>
+
+            <p>
+                Studied the MAVLink communication protocol
+                and developed MATLAB code to decode MAVLink
+                messages, with an emphasis on UAV telemetry
+                and message structure.
+            </p>
+
+            <div class="tags">
+                <span>MATLAB</span>
+                <span>MAVLink</span>
+                <span>UAV Telemetry</span>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="category">Robotics & Navigation</div>
+
+            <h3>
+                Inertial Navigation Aided Obstacle Avoidance Car
+            </h3>
+
+            <span class="status">Ongoing</span>
+
+            <p>
+                Developing an IMU-based dead-reckoning
+                robotic car using QR-coded checkpoints
+                for drift correction and detour logic
+                for obstacle avoidance.
+            </p>
+
+            <div class="tags">
+                <span>ESP32-CAM</span>
+                <span>MPU-9250</span>
+                <span>Arduino UNO Q</span>
+                <span>Arduino App Lab</span>
+            </div>
+
+        </article>
+
+        <article class="project-card">
+
+            <div class="category">Robotics / Competition</div>
+
+            <h3>Wireless Obstacle Avoidance Robotic Car</h3>
+
+            <span class="status">2025</span>
+
+            <p>
+                Worked on a wireless obstacle avoidance
+                robotic car using TF-Luna LiDAR, Arduino Uno
+                and LabVIEW. Presented the project at the
+                NI System Design Contest 2025.
+            </p>
+
+            <div class="tags">
+                <span>LabVIEW</span>
+                <span>Arduino Uno</span>
+                <span>TF-Luna LiDAR</span>
+                <span>Robotics</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Certifications -->
+
+<section id="certifications">
+
+    <h2>Certifications</h2>
+
+    <div class="credential">
+
+        <div class="credential-icon">CLAD</div>
+
+        <div>
+            <h3>Certified LabVIEW Associate Developer</h3>
+            <p>National Instruments (NI)</p>
+            <span class="muted">CLAD Certification</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Achievements -->
+
+<section id="achievements">
+
+    <h2>Achievements</h2>
+
+    <div class="credential">
+
+        <div class="rank">
+            <small>TOP</small>
+            <strong>10</strong>
+            <small>FINALIST</small>
+        </div>
+
+        <div>
+
+            <h3>NI System Design Contest 2025</h3>
+
+            <p><strong>Team Lead | Top 10 Finalist</strong></p>
+
+            <p>IIT Madras Research Park</p>
+
+            <p class="muted">
+                Led the team and presented a wireless
+                obstacle avoidance robotic car built
+                using LabVIEW and Arduino.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Automatically Scrolling Gallery -->
+
+<section id="gallery">
+
+    <div class="gallery-heading">
+
+        <div>
+
+            <h2>Project Gallery</h2>
+
+            <p>
+                A collection of my engineering projects,
+                hardware demonstrations and UAV activities.
+            </p>
+
+        </div>
+
+        <div class="gallery-controls">
+
+            <button id="prevButton"
+                    aria-label="Previous photo">
+                ←
+            </button>
+
+            <button id="pauseButton"
+                    aria-label="Toggle automatic scrolling">
+                Pause
+            </button>
+
+            <button id="nextButton"
+                    aria-label="Next photo">
+                →
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="gallery-track"
+         id="galleryTrack"
+         tabindex="0"
+         aria-label="Project photos and video">
+
+    </div>
+
+    <div class="gallery-note">
+
+        <span>7 photos · 1 video</span>
+
+        <span>
+            Swipe to explore or select a photo to enlarge.
+        </span>
+
+    </div>
+
+</section>
+
+<!-- Full Image Preview -->
+
+<dialog id="imageDialog">
+
+    <img id="previewImage" alt="">
+
+    <div class="preview-bottom">
+
+        <strong id="previewTitle"></strong>
+
+        <button class="close-preview" id="closePreview">
+            Close ×
+        </button>
+
+    </div>
+
+</dialog>
+
+<!-- Get in Touch -->
+
+<section id="contact">
+
+    <h2>Get in Touch</h2>
+
+    <div class="contact-grid">
+
+        <div class="contact-intro">
+
+            <h3>Open to Opportunities</h3>
+
+            <p>
+                I am interested in entry-level engineering
+                opportunities in avionics, UAV systems,
+                embedded systems, flight control and
+                aerospace technology.
+            </p>
+
+            <p>
+                Feel free to contact me regarding job
+                opportunities, internships or engineering
+                collaborations.
+            </p>
+
+            <a href="mailto:g.bhanuteja.21@gmail.com?subject=Engineering%20Opportunity"
+               class="btn btn-primary">
+
+                Send an Email ↗
+
+            </a>
+
+        </div>
+
+        <div class="contact-details">
+
+            <div class="contact-item">
+
+                <small>Email Address</small>
+
+                <a href="mailto:g.bhanuteja.21@gmail.com">
+                    g.bhanuteja.21@gmail.com
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>Phone Number</small>
+
+                <a href="tel:+919390049545">
+                    +91 9390049545
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>LinkedIn</small>
+
+                <a href="https://www.linkedin.com/in/bhanu-teja-g21/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    linkedin.com/in/bhanu-teja-g21 ↗
+
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <small>GitHub</small>
+
+                <a href="https://github.com/bhanutejag21"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    github.com/bhanutejag21 ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <div class="footer-name">
+                Bhanu Teja Siva Ram Guthula
+            </div>
+
+            <div class="copyright">
+                © <span id="year"></span>
+                All Rights Reserved.
+            </div>
+
+        </div>
+
+        <div class="visitor-counter">
+
+            <small>TOTAL VISITS (THIS BROWSER)</small>
+
+            <div id="visitor-count">—</div>
+
+            <small>Portfolio page views</small>
+
+        </div>
+
+        <a href="#home" class="back-top">
+            Back to Top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+<script>
+
+/* Technical Skills */
+
+const skills = [
+
+    {
+        title: "Programming Languages",
+        items: [
+            "Python", "MATLAB", "C (Basics)", "C++ (Basics)"
+        ]
+    },
+
+    {
+        title: "UAV & Avionics",
+        items: [
+            "Pixhawk", "ArduPilot", "Mission Planner",
+            "GPS", "IMU Navigation", "Fixed-Wing UAV",
+            "Multirotor Assembly"
+        ]
+    },
+
+    {
+        title: "Embedded Systems",
+        items: [
+            "Arduino Uno", "Arduino Nano", "Arduino UNO Q",
+            "ESP32-CAM", "MCP2515", "Sensor Interfacing",
+            "Hardware Debugging", "Soldering"
+        ]
+    },
+
+    {
+        title: "Communication Protocols",
+        items: [
+            "CAN 2.0B", "SPI", "MAVLink", "UAV Telemetry"
+        ]
+    },
+
+    {
+        title: "Control Systems",
+        items: [
+            "MATLAB", "Simulink", "PID Control",
+            "Sliding Mode Control", "Fractional Order Control",
+            "Grey Wolf Optimizer"
+        ]
+    },
+
+    {
+        title: "Software & Development Tools",
+        items: [
+            "MATLAB", "Simulink", "LabVIEW",
+            "Arduino IDE", "Arduino App Lab",
+            "Mission Planner"
+        ]
+    },
+
+    {
+        title: "RF & Communication Fundamentals",
+        items: [
+            "Free Space Path Loss", "Radio Horizon",
+            "FSK", "GFSK", "PSK", "FDMA",
+            "TDMA", "CDMA", "SDR Basics", "EMI / EMC"
+        ]
+    },
+
+    {
+        title: "Relevant Coursework",
+        items: [
+            "Aircraft Communication Systems",
+            "Avionics Embedded Systems",
+            "Aircraft Electromagnetic Environment",
+            "DO-178B", "DO-254"
+        ]
+    }
+
+];
+
+document.getElementById("skillsGrid").innerHTML =
+    skills.map(skill => `
+        <article class="skill-box">
+            <h3>${skill.title}</h3>
+            <div class="tags">
+                ${skill.items.map(item =>
+                    `<span>${item}</span>`
+                ).join("")}
+            </div>
+        </article>
+    `).join("");
+
+
+/* Gallery Photos and Video */
+
+const media = [
+
+    {
+        type: "image",
+        src: "assets/robot-prototype.jpg",
+        title: "Robotic Car Prototype",
+        description: "Arduino-based robotic car hardware and wiring."
+    },
+
+    {
+        type: "image",
+        src: "assets/uav-workbench.jpg",
+        title: "UAV Assembly Workbench",
+        description: "Drone components, transmitter and electrical test equipment."
+    },
+
+    {
+        type: "video",
+        src: "assets/uav-demo.mp4",
+        poster: "assets/uav-video-poster.jpg",
+        title: "UAV Demonstration",
+        description: "Engineering demonstration video."
+    },
+
+    {
+        type: "image",
+        src: "assets/robot-front.jpg",
+        title: "Obstacle Avoidance Robot",
+        description: "Front view of the robotic car and sensor assembly."
+    },
+
+    {
+        type: "image",
+        src: "assets/project-demonstration.jpg",
+        title: "Project Demonstration",
+        description: "Hands-on engineering demonstration and discussion."
+    },
+
+    {
+        type: "image",
+        src: "assets/team-demo.jpg",
+        title: "Hardware Demonstration",
+        description: "Demonstrating project hardware and software."
+    },
+
+    {
+        type: "image",
+        src: "assets/presentation.jpg",
+        title: "NI System Design Contest",
+        description: "Technical presentation of the obstacle avoidance robotic car."
+    },
+
+    {
+        type: "image",
+        src: "assets/uav-outdoors.jpg",
+        title: "UAV Field Activity",
+        description: "Multirotor setup during an outdoor engineering activity."
+    }
+
+];
+
+const galleryTrack = document.getElementById("galleryTrack");
+
+galleryTrack.innerHTML = media.map((item, index) => `
+
+    <article class="gallery-card">
+
+        ${item.type === "video" ?
+
+            `<div class="gallery-media">
+                <video controls playsinline
+                       preload="none"
+                       poster="${item.poster}"
+                       aria-label="${item.title}">
+                    <source src="${item.src}" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+            </div>`
+
+            :
+
+            `<button class="gallery-media photo-button"
+                     data-index="${index}"
+                     aria-label="Enlarge ${item.title}">
+                <img src="${item.src}"
+                     alt="${item.title}"
+                     loading="lazy">
+            </button>`
+
+        }
+
+        <div class="gallery-caption">
+
+            <h3>${item.title}</h3>
+
+            <p>${item.description}</p>
+
+        </div>
+
+    </article>
+
+`).join("");
+
+
+/* Automatic Gallery Scroll */
+
+const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+);
+
+let autoScroll = !reducedMotion.matches;
+let galleryHovered = false;
+let galleryVisible = false;
+let lastInteraction = 0;
+
+const pauseButton = document.getElementById("pauseButton");
+
+pauseButton.textContent = autoScroll ? "Pause" : "Play";
+
+function moveGallery(direction) {
+
+    const card = galleryTrack.querySelector(".gallery-card");
+
+    const gap = parseFloat(
+        getComputedStyle(galleryTrack).columnGap
+    ) || 18;
+
+    const step = card.getBoundingClientRect().width + gap;
+
+    const maxScroll =
+        galleryTrack.scrollWidth - galleryTrack.clientWidth;
+
+    let target = galleryTrack.scrollLeft + direction * step;
+
+    if (direction > 0 &&
+        galleryTrack.scrollLeft >= maxScroll - 5) {
+
+        target = 0;
+
+    } else if (direction < 0 &&
+               galleryTrack.scrollLeft <= 5) {
+
+        target = maxScroll;
+
+    } else {
+
+        target = Math.max(0, Math.min(maxScroll, target));
+
+    }
+
+    galleryTrack.scrollTo({
+        left: target,
+        behavior: reducedMotion.matches ? "auto" : "smooth"
+    });
+
+}
+
+document.getElementById("nextButton").onclick = () => {
+    lastInteraction = Date.now();
+    moveGallery(1);
+};
+
+document.getElementById("prevButton").onclick = () => {
+    lastInteraction = Date.now();
+    moveGallery(-1);
+};
+
+pauseButton.onclick = () => {
+
+    autoScroll = !autoScroll;
+
+    pauseButton.textContent = autoScroll ? "Pause" : "Play";
+
+    lastInteraction = Date.now();
+
+};
+
+galleryTrack.addEventListener("mouseenter", () => {
+    galleryHovered = true;
+});
+
+galleryTrack.addEventListener("mouseleave", () => {
+    galleryHovered = false;
+    lastInteraction = Date.now();
+});
+
+galleryTrack.addEventListener("touchstart", () => {
+    lastInteraction = Date.now();
+}, { passive: true });
+
+galleryTrack.addEventListener("touchend", () => {
+    lastInteraction = Date.now();
+}, { passive: true });
+
+galleryTrack.addEventListener("wheel", () => {
+    lastInteraction = Date.now();
+}, { passive: true });
+
+if ("IntersectionObserver" in window) {
+
+    const galleryObserver = new IntersectionObserver(entries => {
+        galleryVisible = entries[0].isIntersecting;
+    }, { threshold: 0.15 });
+
+    galleryObserver.observe(galleryTrack);
+
+} else {
+
+    galleryVisible = true;
+
+}
+
+function videoIsPlaying() {
+
+    return Array.from(
+        galleryTrack.querySelectorAll("video")
+    ).some(video => !video.paused && !video.ended);
+
+}
+
+setInterval(() => {
+
+    if (
+        autoScroll &&
+        galleryVisible &&
+        !galleryHovered &&
+        !document.hidden &&
+        !videoIsPlaying() &&
+        !imageDialog.open &&
+        !galleryTrack.contains(document.activeElement) &&
+        Date.now() - lastInteraction > 4500
+    ) {
+
+        moveGallery(1);
+
+    }
+
+}, 3500);
+
+
+/* Full Image Preview */
+
+const imageDialog = document.getElementById("imageDialog");
+
+const previewImage = document.getElementById("previewImage");
+
+const previewTitle = document.getElementById("previewTitle");
+
+document.querySelectorAll(".photo-button").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const item = media[Number(button.dataset.index)];
+
+        previewImage.src = item.src;
+        previewImage.alt = item.title;
+        previewTitle.textContent = item.title;
+
+        galleryTrack.querySelectorAll("video")
+            .forEach(video => video.pause());
+
+        imageDialog.showModal();
+
+    });
+
+});
+
+document.getElementById("closePreview").onclick = () => {
+
+    imageDialog.close();
+
+    lastInteraction = Date.now();
+
+};
+
+imageDialog.addEventListener("click", event => {
+
+    if (event.target === imageDialog) {
+
+        imageDialog.close();
+
+    }
+
+});
+
+imageDialog.addEventListener("close", () => {
+    lastInteraction = Date.now();
+});
+
+
+/* Mobile Navigation */
+
+const menuButton = document.getElementById("menuButton");
+
+const navigation = document.getElementById("navigation");
+
+menuButton.addEventListener("click", () => {
+
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.setAttribute("aria-expanded", isOpen);
+
+    menuButton.textContent = isOpen ? "×" : "☰";
+
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navigation.classList.remove("open");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+        menuButton.textContent = "☰";
+
+    });
+
+});
+
+
+/* Active Navigation Section */
+
+const sections = document.querySelectorAll("main section[id]");
+
+const navLinks = document.querySelectorAll("nav a");
+
+function updateNavigation() {
+
+    const headerHeight = document.querySelector("header").offsetHeight;
+
+    let current = "home";
+
+    sections.forEach(section => {
+
+        if (section.getBoundingClientRect().top <= headerHeight + 40) {
+
+            current = section.id;
+
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + current
+        );
+
+    });
+
+}
+
+window.addEventListener("scroll", updateNavigation, {
+    passive: true
+});
+
+window.addEventListener("resize", updateNavigation);
+
+updateNavigation();
+
+
+/* Local Visitor Counter */
+
+try {
+
+    let visits = Number(
+        localStorage.getItem("bhanuPortfolioVisits") || 0
+    );
+
+    if (!Number.isFinite(visits) || visits < 0) {
+        visits = 0;
+    }
+
+    visits++;
+
+    localStorage.setItem("bhanuPortfolioVisits", visits);
+
+    document.getElementById("visitor-count").textContent =
+        visits.toLocaleString("en-IN");
+
+} catch (error) {
+
+    document.getElementById("visitor-count").textContent = "—";
+
+}
+
+
+/* Copyright Year */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
